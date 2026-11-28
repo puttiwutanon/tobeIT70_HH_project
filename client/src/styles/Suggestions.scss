@@ -78,4 +78,29 @@
     font-weight: 600;
     white-space: nowrap;
   }
+
+&__pm--empty {
+    background: var(--surface-2);
+    color: var(--text-muted);
+    font-weight: 400;
+  }
+
+  &__skeleton {
+    height: 72px;
+    border-radius: 12px;
+    background: linear-gradient(90deg, var(--surface) 25%, var(--hover) 50%, var(--surface) 75%);
+    background-size: 200% 100%;
+    animation: suggest-shimmer 1.2s linear infinite;
+  }
+
+  &__retry {
+    margin-top: 8px;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 10px;
+    background: var(--primary);
+    color: var(--on-primary);
+    font: inherit;
+    cursor: pointer;
+  }
 }

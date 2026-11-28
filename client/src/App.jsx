@@ -1,5 +1,5 @@
 // src/App.jsx
-import React from 'react';
+import {React, useEffect} from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import MapPage from './pages/MapPages'; 
 import Suggestions from './pages/Suggestions'; 
@@ -8,8 +8,10 @@ import BottomNav from './components/BottomNav';
 import './styles/App.scss';
 import './styles/theme.scss';
 import { ThemeProvider } from './context/ThemeContext';
+import { prefetchParks } from './services/parks';
 
 export default function App() {
+  useEffect(() => { prefetchParks(); }, []);
   return (
     <ThemeProvider>
       <Router>
