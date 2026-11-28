@@ -1,0 +1,43 @@
+.aqi-card {
+  background-color: var(--surface);
+  color: var(--text);
+  border-radius: 1.5rem;
+  padding: 1rem 1.25rem;
+  box-shadow: var(--shadow-lg);
+  pointer-events: auto;
+
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+
+  @media (min-width: 768px) {
+    width: 380px;
+    margin: 0;
+  }
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0.75rem;
+    h3 { margin: 0; }
+  }
+
+  &__main { display: flex; flex-direction: column; gap: 0.5rem; }
+  &__value { display: flex; align-items: baseline; gap: 0.5rem; }
+  &__pm25 { font-size: 1.5rem; font-weight: 700; color: var(--text); }
+  &__unit { font-size: 0.875rem; color: var(--text-muted); }
+}
+
+// the route result text sits under the card, so give it a card too
+.route-summary {
+  margin-top: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 1rem;
+  box-shadow: var(--shadow-lg);
+  font-size: 0.9rem;
+
+  p { margin: 0.25rem 0; }
+}

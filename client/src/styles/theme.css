@@ -1,0 +1,46 @@
+:root,
+[data-theme=light] {
+  color-scheme: light;
+  --bg: #f4f7f4;
+  --surface: #ffffff;
+  --surface-2: #eef2ee;
+  --hover: #f3f4f6;
+  --input-bg: #ffffff;
+  --text: #1b1f1b;
+  --text-muted: #667066;
+  --border: #e0e6e0;
+  --primary: #2e7d32;
+  --on-primary: #ffffff;
+  --primary-soft: #eef2ff;
+  --primary-strong: #1e3a8a;
+  --accent: #3b82f6;
+  --link: #1d4ed8;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+[data-theme=dark] {
+  color-scheme: dark;
+  --bg: #313338;
+  --surface: #2b2d31;
+  --surface-2: #1e1f22;
+  --hover: #35373c;
+  --input-bg: #1e1f22;
+  --text: #f2f3f5;
+  --text-muted: #949ba4;
+  --border: #3f4147;
+  --primary: #5865f2;
+  --on-primary: #ffffff;
+  --primary-soft: #404249;
+  --primary-strong: #ffffff;
+  --accent: #949cf7;
+  --link: #00a8fc;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.2s, color 0.2s;
+}/*# sourceMappingURL=theme.css.map */

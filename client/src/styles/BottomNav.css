@@ -1,0 +1,60 @@
+.floating-nav {
+  display: flex;
+  background-color: var(--surface);
+  border-radius: 2rem;
+  box-shadow: var(--shadow-lg);
+  pointer-events: auto;
+  padding: 0.5rem;
+  gap: 0.5rem;
+  flex-direction: row;
+}
+@media (max-width: 767px) {
+  .floating-nav {
+    width: 100%;
+    justify-content: space-around;
+    border-radius: 1.5rem;
+  }
+  .floating-nav__item {
+    flex: 1;
+    padding: 0.5rem 0.25rem;
+  }
+}
+@media (min-width: 768px) {
+  .floating-nav {
+    flex-direction: column;
+    height: 100%;
+    padding: 1rem 0.5rem;
+    align-items: center;
+    justify-content: center;
+  }
+}
+.floating-nav__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 1.5rem;
+  cursor: pointer;
+  color: var(--text-muted);
+  transition: all 0.2s ease-in-out;
+}
+.floating-nav__item:hover {
+  background-color: var(--hover);
+  color: var(--text);
+}
+.floating-nav__item.active {
+  background-color: var(--primary-soft);
+  color: var(--primary-strong);
+}
+.floating-nav__item.active .floating-nav__icon {
+  color: var(--accent);
+}
+.floating-nav__label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-top: 0.25rem;
+  white-space: nowrap;
+}/*# sourceMappingURL=BottomNav.css.map */

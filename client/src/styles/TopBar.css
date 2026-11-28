@@ -1,0 +1,78 @@
+.top-bar {
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow-lg);
+  padding: 1.5rem 1rem 0.75rem;
+  border-radius: 0 0 1.5rem 1.5rem;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+.top-bar input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  color: #374151;
+}
+.top-bar input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 1px #3b82f6;
+}
+.top-bar .place-input {
+  position: relative;
+}
+.top-bar .place-input__list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  max-height: 260px;
+  overflow-y: auto;
+}
+.top-bar .place-input__item {
+  display: flex;
+  flex-direction: column;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+.top-bar .place-input__item:hover {
+  background: #f1f5f1;
+}
+.top-bar .place-input__item small {
+  color: #777;
+}
+.top-bar .place-input__hint {
+  padding: 8px 12px;
+  color: #777;
+}
+.top-bar {
+  /* Desktop transformation */
+}
+@media (min-width: 768px) {
+  .top-bar {
+    border-radius: 1rem;
+    padding: 1.25rem;
+    min-width: 320px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  }
+}
+.top-bar__row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+.top-bar__row:last-child {
+  margin-bottom: 0;
+}
+.top-bar {
+  /* ... rest of the TopBar styles remain the same ... */
+}/*# sourceMappingURL=TopBar.css.map */
